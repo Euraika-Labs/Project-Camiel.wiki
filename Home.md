@@ -10,9 +10,9 @@ Camiel is een persoonlijk eerbetoon aan mijn vader, **Camiel**. Zijn naam, waard
 
 De hond Camiel is dus geen gimmick. Hij is een vertaling van een vaderlijk, warm en leergierig karakter naar een veilige digitale vriend voor kinderen.
 
-## Wat moet Codex begrijpen?
+## Kern van het product
 
-Codex moet dit project behandelen als een serieus product met ziel. Niet als een snelle demo. Niet als een standaard chatbot. Niet als een gewone game.
+Camiel is een serieus product met ziel. Geen snelle demo, geen standaard chatbot en geen gewone game, maar een warme en veilige leerervaring voor jonge kinderen.
 
 De kern:
 
@@ -35,5 +35,4 @@ De kern:
 - [MVP Scope](11-MVP-Scope.md)
 - [AI Orchestration](18-AI-Orchestration.md)
 - [Safety Policy](19-AI-Safety-Policy.md)
-- [Codex Master Prompt](30-Codex-Master-Prompt.md)
 - [Non-Negotiables](35-Non-Negotiables.md)
