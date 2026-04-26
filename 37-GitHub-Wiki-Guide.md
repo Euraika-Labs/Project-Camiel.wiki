@@ -11,7 +11,7 @@ Deze markdownbestanden kunnen gebruikt worden als GitHub Wiki.
 3. Clone de wiki repo:
 
 ```bash
-git clone https://github.com/<owner>/<repo>.wiki.git
+git clone https://github.com/Euraika-Labs/Project-Camiel.wiki.git
 ```
 
 4. Kopieer alle `.md` files uit deze zip naar de wiki repo.

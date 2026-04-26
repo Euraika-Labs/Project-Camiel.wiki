@@ -14,6 +14,12 @@ De hond Camiel is dus geen gimmick. Hij is een vertaling van een vaderlijk, warm
 
 Camiel is een serieus product met ziel. Geen snelle demo, geen standaard chatbot en geen gewone game, maar een warme en veilige leerervaring voor jonge kinderen.
 
+## Huidige alpha en productvisie
+
+De huidige `alpha-v0.0.1` is bewust klein: een eenvoudige Godot-intro voor kinderen vanaf ongeveer 3 jaar, met Camiel als vriendelijk personage, simpele beweging, duidelijke kleuren en rustige interactie.
+
+Deze wiki beschrijft daarnaast de bredere productvisie: een veilige educatieve lees- en taalervaring met oudercontrole, privacy-by-design en gecontroleerde AI-begeleiding. Niet alles in de wiki is dus al onderdeel van de huidige alpha.
+
 De kern:
 
 1. **Kindveiligheid is verplicht.**
