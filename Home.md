@@ -27,12 +27,12 @@ De kern:
 
 ## Startpunten
 
-- [Context Overview](00-Context-Overview.md)
-- [Origin and Dedication](01-Origin-and-Dedication-to-Camiel.md)
-- [Vision](03-Product-Vision.md)
-- [Character Bible](07-Camiel-Character-Bible.md)
-- [Story World](09-Story-World.md)
-- [MVP Scope](11-MVP-Scope.md)
-- [AI Orchestration](18-AI-Orchestration.md)
-- [Safety Policy](19-AI-Safety-Policy.md)
-- [Non-Negotiables](35-Non-Negotiables.md)
+- [Context Overview](00-Context-Overview)
+- [Origin and Dedication](01-Origin-and-Dedication-to-Camiel)
+- [Vision](03-Product-Vision)
+- [Character Bible](07-Camiel-Character-Bible)
+- [Story World](09-Story-World)
+- [MVP Scope](11-MVP-Scope)
+- [AI Orchestration](18-AI-Orchestration)
+- [Safety Policy](19-AI-Safety-Policy)
+- [Non-Negotiables](35-Non-Negotiables)
