@@ -1,6 +1,6 @@
 # 28 — Repo Structure
 
-De doelstructuur hieronder hoort bij de oorspronkelijke productvisie. De huidige projectindeling staat in de [broncode](https://github.com/Euraika-Labs/Project-Camiel/tree/04eff8368144aa5aa561b369f9953940730d274e).
+De doelstructuur hieronder hoort bij de oorspronkelijke productvisie. De huidige projectindeling staat in de [broncode](https://github.com/Euraika-Labs/Project-Camiel/tree/85557108ce2ccd53eac544a4d575ac0fad8406ff).
 
 ## Doelstructuur
 

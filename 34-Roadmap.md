@@ -1,6 +1,6 @@
 # 34 — Roadmap
 
-Dit plan bewaart de oorspronkelijke fasen voor het product. De [actuele roadmap van het 3D-spel](https://github.com/Euraika-Labs/Project-Camiel/blob/04eff8368144aa5aa561b369f9953940730d274e/docs/roadmap.md) beschrijft de speelbare werkversie en de open speeltesten.
+Dit plan bewaart de oorspronkelijke fasen voor het product. De [actuele roadmap van het 3D-spel](https://github.com/Euraika-Labs/Project-Camiel/blob/85557108ce2ccd53eac544a4d575ac0fad8406ff/docs/roadmap.md) beschrijft de speelbare werkversie en de open speeltesten.
 
 ## Fase 0 — Context en fundament
 
