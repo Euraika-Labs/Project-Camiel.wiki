@@ -1,8 +1,8 @@
 # Camiel — volledige Codex/Wiki context
 
-Dit pakket bevat de volledige context voor het project **Camiel**: een veilige, warme, kindvriendelijke AI-speelvriend in de vorm van een Berner Sennenhond.
+Dit pakket bewaart de oorspronkelijke productvisie en persoonlijke context van **Camiel**.
 
-De documenten zijn bedoeld om rechtstreeks door Codex gebruikt te worden als bron van waarheid en om daarna als GitHub Wiki te worden omgezet.
+Voor de speelbare 3D-versie, de actuele broncode en de bouwinstructies begin je bij [Actuele werkversie](Actuele-werkversie).
 
 ## Essentie
 
@@ -22,7 +22,7 @@ Camiel de app mag mijn vader nooit letterlijk nabootsen, claimen hem te zijn of 
 
 ## Gebruik
 
-Voor Codex:
+Voor werk aan de productvisie:
 
 1. Lees eerst `Home.md`.
 2. Lees daarna `00-Context-Overview.md`.

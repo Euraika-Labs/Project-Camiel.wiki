@@ -1,5 +1,7 @@
 # 27 — Tech Stack
 
+Dit is de oorspronkelijk voorgestelde stack. De [actuele werkversie](Actuele-werkversie) draait in Godot 4.7.2 met 3D-scènes en de Compatibility-renderer.
+
 ## Gameclient
 
 - Godot 4.x

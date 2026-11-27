@@ -1,6 +1,6 @@
 # CONTEXT — Camiel
 
-Codex must read this first.
+This page records the original product and identity brief. The playable 3D game and its source documentation are linked from [Actuele werkversie](Actuele-werkversie).
 
 ## Core idea
 
@@ -52,7 +52,7 @@ Camiel may carry my father's values. He may not pretend to be him.
 - no dark patterns;
 - small MVP, strong architecture.
 
-## Technical direction
+## Original technical direction
 
 - Godot 4.x for the 2D app;
 - FastAPI backend for MVP;

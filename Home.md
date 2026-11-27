@@ -2,7 +2,7 @@
 
 Welkom in de projectwiki van **Camiel**.
 
-Camiel is een veilige, kindvriendelijke, educatieve AI-speelvriend in de vorm van een Berner Sennenhond. Hij helpt kinderen lezen, woorden begrijpen, oefenen, luisteren, vertellen en spelen.
+Camiel is een Nederlandstalig 3D-leerspel waarin een Berner sennenhond kinderen door de bostuin en zes korte lessen begeleidt.
 
 Maar Camiel is meer dan software.
 
@@ -14,11 +14,11 @@ De hond Camiel is dus geen gimmick. Hij is een vertaling van een vaderlijk, warm
 
 Camiel is een serieus product met ziel. Geen snelle demo, geen standaard chatbot en geen gewone game, maar een warme en veilige leerervaring voor jonge kinderen.
 
-## Huidige alpha en productvisie
+## Huidige werkversie en productvisie
 
-De huidige `alpha-v0.0.1` is bewust klein: een eenvoudige Godot-intro voor kinderen vanaf ongeveer 3 jaar, met Camiel als vriendelijk personage, simpele beweging, duidelijke kleuren en rustige interactie.
+In **alpha-v0.0.45** oefent Camiel met kleuren, vormen, tellen en volgorde. Hij spreekt de opdrachten uit en viert de zes afgeronde lessen op het tuinfeest. Deze werkversie geeft hem zachte hangoren, een ivoorkleurige bles en een groene halsdoek. [Spelen en bouwen](Actuele-werkversie)
 
-Deze wiki beschrijft daarnaast de bredere productvisie: een veilige educatieve lees- en taalervaring met oudercontrole, privacy-by-design en gecontroleerde AI-begeleiding. Niet alles in de wiki is dus al onderdeel van de huidige alpha.
+De pagina’s over lezen, taal, oudercontrole en AI beschrijven de bredere productvisie. De huidige werkversie gebruikt gebundelde Nederlandse spraak en bewaart de voortgang lokaal.
 
 De kern:
 
@@ -33,6 +33,7 @@ De kern:
 
 ## Startpunten
 
+- [Actuele werkversie](Actuele-werkversie)
 - [Context Overview](00-Context-Overview)
 - [Origin and Dedication](01-Origin-and-Dedication-to-Camiel)
 - [Vision](03-Product-Vision)

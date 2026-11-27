@@ -1,5 +1,7 @@
 # 00 — Context Overview
 
+Deze pagina beschrijft de oorspronkelijke productvisie. De handleidingen voor het 3D-spel staan bij [Actuele werkversie](Actuele-werkversie).
+
 ## Eén zin
 
 **Camiel is een veilige, warme, kindvriendelijke AI-speelvriend in de vorm van een Berner Sennenhond, geïnspireerd op mijn vader Camiel, die kinderen helpt lezen, leren en spelen.**

@@ -1,5 +1,7 @@
 # 16 — Backend Architecture
 
+De backend hieronder hoort bij de productvisie. De [actuele 3D-werkversie](Actuele-werkversie) gebruikt lokale voortgang en gebundelde Nederlandse spraak.
+
 ## Doel backend
 
 De backend is de veilige laag tussen kind, content, oudercontrole en AI.

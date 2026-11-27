@@ -6,7 +6,7 @@ De MVP moet bewijzen dat Camiel werkt als gevoel, structuur en veilige basis.
 
 De MVP hoeft niet veel content te hebben. Hij moet wel de juiste architectuur tonen.
 
-Let op: dit document beschrijft de product-MVP waar Camiel naartoe groeit. De huidige `alpha-v0.0.1` is kleiner en beperkt tot een speelbare Godot-intro zonder backend, ouderhoek of echte AI-flow.
+Dit document beschrijft de beoogde product-MVP. De [actuele 3D-werkversie](Actuele-werkversie) bevat een intro, zes lessen met gebundelde spraak, een tuinfeest en een lokaal ouderdashboard.
 
 ## MVP bevat
 

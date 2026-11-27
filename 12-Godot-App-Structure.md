@@ -1,5 +1,7 @@
 # 12 — Godot App Structure
 
+Deze pagina bewaart de oorspronkelijk voorgestelde projectindeling. De huidige broncode opent rechtstreeks vanuit `project.godot` in de repository. [Actuele werkversie](Actuele-werkversie)
+
 ## Engine
 
 Gebruik Godot 4.x.

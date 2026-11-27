@@ -2,9 +2,12 @@
 
 ## Start
 - [Home](Home)
+- [Actuele werkversie](Actuele-werkversie)
 - [Context Overview](00-Context-Overview)
 - [Project Brief](02-Project-Brief)
 - [Glossary](39-Glossary)
+
+De pagina’s hieronder bewaren de productvisie en het oorspronkelijke ontwerp.
 
 ## Persoonlijke kern
 - [Origin and Dedication](01-Origin-and-Dedication-to-Camiel)

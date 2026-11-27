@@ -6,7 +6,7 @@ Camiel richt zich op jonge kinderen die leren lezen en taal ontdekken.
 
 Indicatieve leeftijd:
 
-- vanaf ongeveer 3 jaar voor de huidige alpha-intro, met eenvoudige beweging, kleuren en rustige interactie;
+- vanaf ongeveer 3 jaar voor de intro en zes lessen in de [3D-werkversie](Actuele-werkversie), met eenvoudige beweging, gesproken opdrachten en rustige interactie;
 - 5 tot 9 jaar voor de latere kernervaring rond lezen en taal;
 - uitbreidbaar naar jongere kinderen voor luisteren en woordherkenning;
 - uitbreidbaar naar oudere kinderen voor begrijpend lezen en woordenschat.

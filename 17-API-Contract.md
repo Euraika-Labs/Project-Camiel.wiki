@@ -1,5 +1,7 @@
 # 17 — API Contract
 
+Dit is het voorgestelde API-contract voor de productvisie. De werkversie heeft een afzonderlijk [lokaal ouderdashboard](https://github.com/Euraika-Labs/Project-Camiel/blob/04eff8368144aa5aa561b369f9953940730d274e/docs/parent-dashboard.md).
+
 ## Base URL
 
 Development:

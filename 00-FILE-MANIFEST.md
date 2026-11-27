@@ -47,6 +47,7 @@
 - `42-Ethical-Use-of-Father-Inspiration.md`
 - `43-Product-Copy.md`
 - `44-Launch-Checklist.md`
+- `Actuele-werkversie.md`
 - `CONTEXT.md`
 - `Home.md`
 - `README.md`
